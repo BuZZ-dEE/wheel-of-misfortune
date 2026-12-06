@@ -2,6 +2,8 @@ import { defineConfig } from 'vitest/config'
 import vue from '@vitejs/plugin-vue'
 
 export default defineConfig({
+  // Served as a GitHub Pages project site, i.e. /wheel-of-misfortune/.
+  base: '/wheel-of-misfortune/',
   plugins: [vue()],
   test: {
     environment: 'jsdom',
